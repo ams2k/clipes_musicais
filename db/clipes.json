@@ -854,7 +854,7 @@
     "genre": "MPB" 
   },
   {
-    "id":  "Xuy_jIKN7Lw", 
+    "id":  "s0XGlbvYfRo", 
     "title": "Waiting For A Train", 
     "artist": "Flash And The Pan", 
     "year": 1983, 
@@ -935,7 +935,7 @@
     "title": "A Lenda", 
     "artist": "Sandy e Junior", 
     "year": 1999, 
-    "genre": "Pop" 
+    "genre": "MPB" 
   },
   {
     "id":  "502h2lATML4", 
@@ -1855,8 +1855,8 @@
     "genre": "Romântica" 
   },
   {
-    "id":  "QzZ-mtE1EHc", 
-    "title": "I Wanna Dance", 
+    "id":  "OnZmC6B06Kk", 
+    "title": "I Wanna Dance With Somebody", 
     "artist": "Whitney Houston", 
     "year": 1987, 
     "genre": "Pop" 
@@ -2867,6 +2867,62 @@
     "title": "One Day in Your Life", 
     "artist": "Michael Jackson", 
     "year": 1975,
+    "genre": "Pop" 
+  },
+  {
+    "id":  "5HI_xFQWiYU", 
+    "title": "The Promise", 
+    "artist": "When In Rome", 
+    "year": 1988,
+    "genre": "Pop" 
+  },
+  {
+    "id":  "6Uxc9eFcZyM", 
+    "title": "Save a Prayer", 
+    "artist": "Duran Duran", 
+    "year": 1982,
+    "genre": "Pop" 
+  },
+  {
+    "id":  "s6VaeFCxta8", 
+    "title": "Hunting High and Low", 
+    "artist": "A-Ha", 
+    "year": 1985,
+    "genre": "Pop" 
+  },
+  {
+    "id":  "VZt7J0iaUD0", 
+    "title": "Luka", 
+    "artist": "Suzane Vega", 
+    "year": 1987,
+    "genre": "Pop" 
+  },
+  {
+    "id":  "vO8XQD6mHNg", 
+    "title": "Tô Nem Aí", 
+    "artist": "Luka", 
+    "year": 2003,
+    "genre": "Pop" 
+  },
+  {
+    "id":  "fwkANwQSELU", 
+    "title": "Você me Vira a Cabeça", 
+    "artist": "Alcione", 
+    "year": 2004,
+    "genre": "MPB" 
+  },
+  {
+    "id":  "q8WSdypJ4WA", 
+    "title": "U Can't Touch This", 
+    "artist": "MC Hammer", 
+    "year": 1990,
+    "genre": "Pop" 
+  },
+  {
+    "id":  "Uc8wmLul3uw", 
+    "title": "Shake You Down", 
+    "artist": "Gregory Abbott", 
+    "year": 1986,
     "genre": "Pop" 
   }   
 ]
