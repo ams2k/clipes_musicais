@@ -2924,5 +2924,33 @@
     "artist": "Gregory Abbott", 
     "year": 1986,
     "genre": "Pop" 
+  },
+  {
+    "id":  "HWjCStB6k4o", 
+    "title": "Happy Nation", 
+    "artist": "Ace of Base", 
+    "year": 1992,
+    "genre": "Pop" 
+  },
+  {
+    "id":  "gvlhHJNppQg", 
+    "title": "I Miss You", 
+    "artist": "Klymaxx", 
+    "year": 1984,
+    "genre": "Pop" 
+  },
+  {
+    "id":  "c18441Eh_WE", 
+    "title": "Can't Get You Out Of My Head", 
+    "artist": "Kylie Minogue", 
+    "year": 2001,
+    "genre": "Pop" 
+  },
+  {
+    "id":  "Dtrgwqei7ww", 
+    "title": "I Like Chopin", 
+    "artist": "Gazebo", 
+    "year": 1983,
+    "genre": "Pop" 
   }   
 ]
