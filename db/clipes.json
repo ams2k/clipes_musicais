@@ -2952,5 +2952,26 @@
     "artist": "Gazebo", 
     "year": 1983,
     "genre": "Pop" 
+  },
+  {
+    "id":  "yalM-2ih7RU", 
+    "title": "Especially For You", 
+    "artist": "Kylie Minogue and Json Donovan", 
+    "year": 1988,
+    "genre": "Pop" 
+  },
+  {
+    "id":  "4BQLE_RrTSU", 
+    "title": "The Time of My Life", 
+    "artist": "Bill Medley & Jennifer Warnes", 
+    "year": 1987,
+    "genre": "Pop" 
+  },
+  {
+    "id":  "KNgCAx-X1VY", 
+    "title": "Cartaz", 
+    "artist": "Fagner", 
+    "year": 1985,
+    "genre": "MPB" 
   }   
 ]
