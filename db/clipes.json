@@ -2973,5 +2973,47 @@
     "artist": "Fagner", 
     "year": 1985,
     "genre": "MPB" 
+  },
+  {
+    "id":  "ASiqxSwHpQ8", 
+    "title": "Love Come Down", 
+    "artist": "Evelyn King", 
+    "year": 1982,
+    "genre": "Pop" 
+  },
+  {
+    "id":  "QYHxGBH6o4M", 
+    "title": "Super Freak", 
+    "artist": "Rick James", 
+    "year": 1981,
+    "genre": "Pop" 
+  },
+  {
+    "id":  "gD6cPE2BHic", 
+    "title": "You Make Me Feel", 
+    "artist": "Sylvester", 
+    "year": 1987,
+    "genre": "Pop" 
+  },
+  {
+    "id":  "BNirQXe8HOA", 
+    "title": "Ain't Nobody", 
+    "artist": "Rufus and Chaka Khan", 
+    "year": 1983,
+    "genre": "Pop" 
+  },
+  {
+    "id":  "VnKrF-ODy7k", 
+    "title": "Por Causa de Você", 
+    "artist": "The Fevers", 
+    "year": 1986,
+    "genre": "MPB" 
+  },
+  {
+    "id":  "0WpfvN2JYdU", 
+    "title": "Ainda Ontem Chorei de Saudade", 
+    "artist": "João Mineiro e Marciano", 
+    "year": 1988,
+    "genre": "Sertanejo" 
   }   
 ]
