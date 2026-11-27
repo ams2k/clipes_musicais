@@ -1421,7 +1421,7 @@
     "genre": "MPB" 
   },
   {
-    "id":  "q37LhcPSLsM", 
+    "id":  "-5zpPdoYLt8", 
     "title": "Aquela Núvem", 
     "artist": "Gilliard", 
     "year": 1979, 
@@ -3015,5 +3015,40 @@
     "artist": "João Mineiro e Marciano", 
     "year": 1988,
     "genre": "Sertanejo" 
+  },
+  {
+    "id":  "MARwGzkCfKk", 
+    "title": "Forever By Your Side", 
+    "artist": "The Manhattans", 
+    "year": 1985,
+    "genre": "Romântica" 
+  },
+  {
+    "id":  "noj_xJqMpVg", 
+    "title": "Me And You", 
+    "artist": "Dave Maclean", 
+    "year": 1973,
+    "genre": "Romântica" 
+  },
+  {
+    "id":  "FOt3oQ_k008", 
+    "title": "Sailing", 
+    "artist": "Rod Stewart", 
+    "year": 1975,
+    "genre": "Romântica" 
+  },
+  {
+    "id":  "7cdAzos8RAw", 
+    "title": "Quando um grande amor se faz", 
+    "artist": "Cleiton e Camargo", 
+    "year": 1998,
+    "genre": "Sertanejo" 
+  },
+  {
+    "id":  "ZD7qwYxLKHo", 
+    "title": "California Dreamin", 
+    "artist": "The Mamas & The Papas", 
+    "year": 1965,
+    "genre": "Pop" 
   }   
 ]
