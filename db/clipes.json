@@ -105,7 +105,7 @@
     "genre": "Pop" 
   },
   { 
-    "id": "6fzhfWWehQo", 
+    "id": "IltVPNqYybw", 
     "title": "Óculos", 
     "artist": "Os Paralamas do Sucesso", 
     "year": 1984, 
@@ -126,7 +126,7 @@
     "genre": "Romântica" 
   },
   { 
-    "id": "JzElvJpZgU4", 
+    "id": "yy3ePRYHmgw", 
     "title": "Nice and Slow", 
     "artist": "Jesse Green", 
     "year": 1976, 
@@ -3010,7 +3010,7 @@
     "genre": "MPB" 
   },
   {
-    "id":  "0WpfvN2JYdU", 
+    "id":  "ZYpt8aSbs5U", 
     "title": "Ainda Ontem Chorei de Saudade", 
     "artist": "João Mineiro e Marciano", 
     "year": 1988,
@@ -3050,5 +3050,26 @@
     "artist": "The Mamas & The Papas", 
     "year": 1965,
     "genre": "Pop" 
+  },
+  {
+    "id":  "hUB_sFcSKVQ", 
+    "title": "Amada Amante", 
+    "artist": "Roberto Carlos", 
+    "year": 1971,
+    "genre": "MPB" 
+  },
+  {
+    "id":  "lheddfD-Jy4", 
+    "title": "Say Say Say", 
+    "artist": "Paul McCartney & Michael Jackson", 
+    "year": 1983,
+    "genre": "Pop" 
+  },
+  {
+    "id":  "i9DEYD2jEmI", 
+    "title": "Sentado à Beira do Caminho", 
+    "artist": "Erasmo Carlos", 
+    "year": 1969,
+    "genre": "MPB" 
   }   
 ]
